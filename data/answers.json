@@ -1,5 +1,5 @@
 {
-  "w1": {
+  "w90": {
     "summary": "Hassan et al. map 18 themes that act as both barriers to and facilitators of AI adoption in health care, with trust at the centre and governance needed from conception to sustained use.",
     "answers": [
       "Process. The five Arksey and O'Malley stages for scoping reviews: identify the question, find relevant studies, select studies, chart the data, and collate and report the results, guided by JBI methodology. The optional sixth stage, consulting stakeholders, was not done. Weak points to note: study selection changed as themes formed, and one author coded the themes (p.4).",
@@ -18,7 +18,7 @@
     "highlights": [],
     "takehomes": []
   },
-  "w2": {
+  "w91": {
     "summary": "Sendak et al. describe how a deep learning sepsis alert, Sepsis Watch, was built and put into routine care at Duke, and show that most of the effort went into workflow design, relationships with clinicians and governance.",
     "answers": [
       "Why rapid response nurses. Frontline emergency staff already had alarm fatigue from an earlier alert. Rapid response nurses could triage alerts across the hospital and call the right doctor (p.4).",
@@ -31,7 +31,7 @@
     "highlights": [],
     "takehomes": []
   },
-  "w3": {
+  "w92": {
     "summary": "Kawamoto et al. reviewed 70 randomised trials of clinical decision support and found four features linked to improved practice: support given automatically as part of the workflow, at the time and place of the decision, as a recommendation, and by computer.",
     "answers": [
       "Odds ratio of 112 with no upper limit. Every trial without the feature failed to improve practice, so the association is strong but its size cannot be estimated. Quote it as a strong association, not as a precise number.",

@@ -1,5 +1,5 @@
 {
-  "w1": [
+  "w90": [
     {
       "src": "assets/figures/w1-hassan-2024-categories.png",
       "alt": "Eighteen categories of barriers to and facilitators of AI adoption, from transparency and explainability to funding and cost",
@@ -15,7 +15,7 @@
       "link": "https://humanfactors.jmir.org/2024/1/e48633"
     }
   ],
-  "w2": [
+  "w91": [
     {
       "src": "assets/figures/w2-sendak-2020-workflow.jpg",
       "alt": "Swimlane diagram of the Sepsis Watch workflow across the rapid response nurse, emergency department physician, emergency department nurse and inpatient nurse",
@@ -38,7 +38,7 @@
       "link": "https://medinform.jmir.org/2020/7/e15182"
     }
   ],
-  "w3": [
+  "w92": [
     {
       "src": "assets/figures/w3-bmj-2005-table6.png",
       "alt": "Table of four decision support features linked to improved practice, with adjusted odds ratios",

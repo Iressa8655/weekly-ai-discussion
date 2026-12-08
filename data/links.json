@@ -1,30 +1,25 @@
 {
+  "w0": {
+    "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
+  },
   "w1": {
-    "notes": "https://docs.google.com/document/d/1jTjA3PmD1id6IdawVWbI3hGyLSkSqten_VQmSZ1GKVU/edit",
     "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
     "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
   },
   "w2": {
-    "notes": "https://docs.google.com/document/d/1_zLkd4e06UBOQWIkOymQBmIriUT8WmptwMK6NeCcxGg/edit",
     "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
-    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform",
-    "slides": "https://iressa8655.github.io/weekly-ai-discussion/assets/slides/w2-sendak-2020-overview.pptx"
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
   },
   "w3": {
-    "notes": "https://docs.google.com/document/d/1XFBhT_ijHpeYmjnm82rxOW1Mje0NuK6dtJDIPysOqmw/edit",
     "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
-    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform",
-    "slides": "https://iressa8655.github.io/weekly-ai-discussion/assets/slides/w3-kawamoto-2005-overview.pptx"
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
   },
   "w4": {
-    "notes": "https://docs.google.com/document/d/12c6-LNvK1Ti9RvVyjBOABocoRKTmMMpTKtLyuF2RCZQ/edit",
     "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
-    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform",
-    "slides": "https://iressa8655.github.io/weekly-ai-discussion/assets/slides/w4-hogg-2023-overview.pptx",
-    "review": "https://iressa8655.github.io/weekly-ai-discussion/assets/slides/w4-scoping-review-progress-2026-11-18.pptx"
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
   },
   "w5": {
-    "review": "https://iressa8655.github.io/weekly-ai-discussion/assets/slides/w5-scoping-review-progress-2026-11-25.pptx",
     "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
     "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
   },
@@ -113,6 +108,53 @@
     "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
   },
   "w27": {
+    "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
+  },
+  "w28": {
+    "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
+  },
+  "w29": {
+    "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
+  },
+  "w30": {
+    "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
+  },
+  "w31": {
+    "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
+  },
+  "w90": {
+    "notes": "https://docs.google.com/document/d/1jTjA3PmD1id6IdawVWbI3hGyLSkSqten_VQmSZ1GKVU/edit",
+    "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
+  },
+  "w91": {
+    "notes": "https://docs.google.com/document/d/1_zLkd4e06UBOQWIkOymQBmIriUT8WmptwMK6NeCcxGg/edit",
+    "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform",
+    "slides": "https://iressa8655.github.io/weekly-ai-discussion/assets/slides/w2-sendak-2020-overview.pptx"
+  },
+  "w92": {
+    "notes": "https://docs.google.com/document/d/1XFBhT_ijHpeYmjnm82rxOW1Mje0NuK6dtJDIPysOqmw/edit",
+    "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform",
+    "slides": "https://iressa8655.github.io/weekly-ai-discussion/assets/slides/w3-kawamoto-2005-overview.pptx"
+  },
+  "w93": {
+    "notes": "https://docs.google.com/document/d/12c6-LNvK1Ti9RvVyjBOABocoRKTmMMpTKtLyuF2RCZQ/edit",
+    "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
+    "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform",
+    "slides": "https://iressa8655.github.io/weekly-ai-discussion/assets/slides/w4-hogg-2023-overview.pptx",
+    "review": "https://iressa8655.github.io/weekly-ai-discussion/assets/slides/w4-scoping-review-progress-2026-11-18.pptx"
+  },
+  "w94": {
+    "review": "https://iressa8655.github.io/weekly-ai-discussion/assets/slides/w5-scoping-review-progress-2026-11-25.pptx"
+  },
+  "w95": {
     "pre": "https://docs.google.com/forms/d/e/1FAIpQLSfS_0nDfFko1G03_0XmjMY7WwQG9w_ckD3_e3VGafe4p-JrUg/viewform",
     "post": "https://docs.google.com/forms/d/e/1FAIpQLSfLA2jNr6aUfJjH3E522VIkebNj1J8yg-FfFC4On3JfnLdF1g/viewform"
   }
