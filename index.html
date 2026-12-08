@@ -503,9 +503,7 @@ function sessionLinks(w) {
   const safe = u => typeof u === "string" && /^https:\/\//.test(u) ? u : "";
   const card = (when, title, desc, url, label) => `<div><span class="when">${when}</span><h3>${title}</h3><p>${desc}</p>${safe(url) ? `<a class="go" href="${esc(safe(url))}" target="_blank" rel="noopener">${label} →</a>` : `<span class="soon">Link coming soon</span>`}</div>`;
   return `<section><h2>This session</h2><div class="sess">
-    ${card("Before", "Pre-session check-in", "Tells us what you already know and think about this week's topic, so we can pitch the discussion. It also works as the sign-in sheet.", L.pre, "Open the check-in")}
-    ${card("During", "Discussion doc", "The 30-minute running order, the learnings table, breakout prompts and main-room questions. Everyone edits it during the session.", L.notes, "Open the discussion doc")}
-    ${card("After", "Session review", "Rate the session and leave any feedback, so we keep a record and improve the next one.", L.post, "Open the review")}
+    ${card("Before, during and after", "Shared discussion doc", "One shared doc for the session. Before: write what you learned and your questions. During: breakout notes. After: your feedback for next week. Anyone with the link can edit.", L.notes, "Open this week's section")}
     ${L.slides ? card("Slides", "Overview slides", "The short briefing that opens the discussion, as a PowerPoint file.", L.slides, "Download the slides") : ""}
     ${L.review ? card("Our review", "Scoping review update", "Where our MSK AI scoping review stands, and what comes next, as a PowerPoint file.", L.review, "Download the update") : ""}
   </div></section>`;
